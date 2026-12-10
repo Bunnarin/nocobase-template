@@ -2,7 +2,7 @@
 don't worry if this looks too intimidating. This is devops and not part of your job. For now, just follow the instruction.
 
 First make sure you have docker desktop up and running on your laptop.
-go to https://github.com/Bunnarin/nocobase-template and create your own repo from it. Then clone it to your laptop, cd into it, and run this
+go to https://github.com/Bunnarin/nocobase-template and click Use this template to get your own repo. Then clone it to your laptop, cd into it, and run this
 ```bash
 docker compose up -d
 ```
