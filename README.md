@@ -8,7 +8,7 @@ docker compose up -d
 ```
 It takes a while for the first time, and after it's done, you can access localhost:13000.
 default username: nocobase
-default password: password123
+default password: admin123
 
 and you can start/stop the container stack in docker desktop
 
